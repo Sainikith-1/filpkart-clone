@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flipkart – India's Shopping Destination</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
+  
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+
+    <
+    <div class="logo" onclick="showToast('Welcome to Flipkart!')">
+      <span class="logo-text">Flipkart</span>
+      <span class="logo-sub">Explore <b style="color:#f8c200">Plus</b> ✦</span>
+    </div>
+
+    
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more"/>
+      <button onclick="handleSearch()">🔍</button>
+    </div>
+
+    <div class="nav-actions">
+      <button class="nav-login" onclick="handleLogin()">Login</button>
+      <div class="nav-btn" onclick="showToast('Navigating to Become a Seller…')">Become a Seller</div>
+      <div class="nav-btn" onclick="showToast('More options coming soon!')">
+        <span class="icon">☰</span> More
+      </div>
+      <div class="nav-btn cart-btn" onclick="showToast('Your cart is empty!')">
+        <span class="icon">🛒</span> Cart
+      </div>
+    </div>
+
+  </div>
+</header>
+
+
+<div class="cat-bar">
+  <div class="cat-inner">
+
+    <div class="cat-item" onclick="showToast('Browsing Grocery…')">
+      
+      <img src="https://images.unsplash.com/photo-1543168256-418811576931?w=128&h=128&fit=crop&auto=format" alt="Grocery"/>
+      <span>Grocery</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Mobiles…')">
+      
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=128&h=128&fit=crop&auto=format" alt="Mobiles"/>
+      <span>Mobiles</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Fashion…')">
+      
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=128&h=128&fit=crop&auto=format" alt="Fashion"/>
+      <span>Fashion</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Electronics…')">
+    
+      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=128&h=128&fit=crop&auto=format" alt="Electronics"/>
+      <span>Electronics</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Home & Furniture…')">
+      
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=128&h=128&fit=crop&auto=format" alt="Home"/>
+      <span>Home</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Appliances…')">
+     
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=128&h=128&fit=crop&auto=format" alt="Appliances"/>
+      <span>Appliances</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Travel…')">
+     
+      <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=128&h=128&fit=crop&auto=format" alt="Travel"/>
+      <span>Travel</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Top Offers…')">
+      
+      <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=128&h=128&fit=crop&auto=format" alt="Top Offers"/>
+      <span>Top Offers</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Beauty & Toys…')">
+    
+      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=128&h=128&fit=crop&auto=format" alt="Beauty"/>
+      <span>Beauty, Toys</span>
+    </div>
+
+    <div class="cat-item" onclick="showToast('Browsing Two Wheelers…')">
+
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=128&h=128&fit=crop&auto=format" alt="Two Wheelers"/>
+      <span>Two Wheelers</span>
+    </div>
+
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-slider" id="slider">
+
+    <div class="slide active">
+      <div class="slide-content">
+        <div class="slide-text">
+          <h2>Big Billion Days</h2>
+          <p>Deals starting at ₹99 &nbsp;|&nbsp; Up to 90% off</p>
+          <button class="slide-cta" onclick="showToast('Exploring Big Billion Days…')">Shop Now</button>
+        </div>
+        <img class="slide-img"
+             src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=460&h=460&fit=crop&auto=format"
+             alt="Smartphone deals"/>
+      </div>
+    </div>
+
+    
+    <div class="slide">
+      <div class="slide-content">
+        <div class="slide-text">
+          <h2>Fashion Fiesta</h2>
+          <p>Branded styles at 70% off</p>
+          <button class="slide-cta" onclick="showToast('Exploring Fashion deals…')">Explore</button>
+        </div>
+        <img class="slide-img"
+             src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=460&h=460&fit=crop&auto=format"
+             alt="Fashion shoes"/>
+      </div>
+    </div>
+
+    
+    <div class="slide">
+      <div class="slide-content">
+        <div class="slide-text">
+          <h2>Electronics Bonanza</h2>
+          <p>Laptops, TVs &amp; more – lowest prices</p>
+          <button class="slide-cta" onclick="showToast('Exploring Electronics…')">Grab Now</button>
+        </div>
+        <img class="slide-img"
+             src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=460&h=460&fit=crop&auto=format"
+             alt="Laptop deals"/>
+      </div>
+    </div>
+
+    
+    <button class="slider-btn prev" onclick="changeSlide(-1)">&#8249;</button>
+    <button class="slider-btn next" onclick="changeSlide(1)">&#8250;</button>
+    <div class="slider-dots" id="dots">
+      <div class="dot active" onclick="goSlide(0)"></div>
+      <div class="dot"        onclick="goSlide(1)"></div>
+      <div class="dot"        onclick="goSlide(2)"></div>
+    </div>
+  </div>
+</div>
+<div class="section">
+  <div class="section-card">
+    <div class="section-header">
+      <div class="flash-header">
+        <span class="section-title">Flash Sale</span>
+        <span class="flash-label">⚡ LIVE</span>
+        <div class="timer-box">
+          <div class="timer-unit" id="th">02</div>
+          <span class="timer-sep">:</span>
+          <div class="timer-unit" id="tm">45</div>
+          <span class="timer-sep">:</span>
+          <div class="timer-unit" id="ts">30</div>
+        </div>
+      </div>
+      <span class="see-all" onclick="showToast('Viewing all Flash Sale products…')">See All »</span>
+    </div>
+    
+    <div class="product-grid" id="flashGrid"></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-card">
+    <div class="section-header">
+      <span class="section-title">🔥 Top Offers for You</span>
+      <span class="see-all" onclick="showToast('Viewing all offers…')">See All »</span>
+    </div>
+    <div class="offers-strip">
+
+      
+      <div class="offer-card" onclick="showToast('Exploring Mobile offers…')">
+        <img src="https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&h=400&fit=crop&auto=format"
+             alt="Mobiles offer"/>
+        <div class="offer-overlay">
+          <div class="offer-title">📱 Mobiles Under ₹10,000</div>
+          <div class="offer-sub">Top brands, budget prices</div>
+        </div>
+      </div>
+
+      
+      <div class="offer-card" onclick="showToast('Exploring Appliances offer…')">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop&auto=format"
+             alt="Appliances offer"/>
+        <div class="offer-overlay">
+          <div class="offer-title">🏠 Kitchen Appliances</div>
+          <div class="offer-sub">Up to 55% off – Today only</div>
+        </div>
+      </div>
+
+     
+      <div class="offer-card" onclick="showToast('Exploring Fashion offer…')">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=400&fit=crop&auto=format"
+             alt="Fashion offer"/>
+        <div class="offer-overlay">
+          <div class="offer-title">👗 Women's Fashion</div>
+          <div class="offer-sub">New arrivals at ₹199+</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-card">
+    <div class="section-header">
+      <span class="section-title">🏆 Best Sellers</span>
+      <span class="see-all" onclick="showToast('Viewing all best sellers…')">See All »</span>
+    </div>
+    <div class="product-grid" id="bestGrid"></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-card">
+    <div class="section-header">
+      <span class="section-title">💳 Bank Offers</span>
+    </div>
+    <div class="bank-strip">
+      <div class="bank-card" onclick="showToast('HDFC 10% cashback applied!')">
+        <div class="bank-logo">🏦</div>
+        <div class="bank-name">HDFC Bank</div>
+        <div class="bank-offer">10% off on EMI transactions</div>
+      </div>
+      <div class="bank-card" onclick="showToast('SBI ₹750 off applied!')">
+        <div class="bank-logo">🏛️</div>
+        <div class="bank-name">SBI Credit Card</div>
+        <div class="bank-offer">Flat ₹750 off on ₹4999+</div>
+      </div>
+      <div class="bank-card" onclick="showToast('Axis 5% cashback applied!')">
+        <div class="bank-logo">💰</div>
+        <div class="bank-name">Axis Bank</div>
+        <div class="bank-offer">5% unlimited cashback</div>
+      </div>
+      <div class="bank-card" onclick="showToast('ICICI offer applied!')">
+        <div class="bank-logo">🏦</div>
+        <div class="bank-name">ICICI Bank</div>
+        <div class="bank-offer">No cost EMI on all cards</div>
+      </div>
+      <div class="bank-card" onclick="showToast('Kotak offer applied!')">
+        <div class="bank-logo">💳</div>
+        <div class="bank-name">Kotak Mahindra</div>
+        <div class="bank-offer">₹500 off on first transaction</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="toast" id="toast"></div>
+
+<script>
+  
+  const flashProducts = [
+    {
+      name: "Samsung Galaxy S23 Ultra 256GB",
+      price: 89999, mrp: 124999, disc: 28,
+      rating: 4.6, reviews: 22340, badge: "HOT",
+      img: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Apple AirPods Pro (2nd Gen)",
+      price: 17990, mrp: 26900, disc: 33,
+      rating: 4.7, reviews: 9823, badge: "NEW",
+      img: "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Sony WH-1000XM5 Headphones",
+      price: 24990, mrp: 34990, disc: 29,
+      rating: 4.8, reviews: 7654, badge: "",
+      img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Nike Air Max 270 Running Shoes",
+      price: 5299, mrp: 8995, disc: 41,
+      rating: 4.5, reviews: 5670, badge: "",
+      img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Dell Inspiron 15 Core i5 Laptop",
+      price: 46990, mrp: 64990, disc: 28,
+      rating: 4.4, reviews: 2310, badge: "HOT",
+      img: "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Levi's 511 Slim Fit Jeans",
+      price: 1499, mrp: 3499, disc: 57,
+      rating: 4.2, reviews: 8922, badge: "",
+      img: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Prestige Induction Cooktop 2000W",
+      price: 1799, mrp: 3200, disc: 44,
+      rating: 4.0, reviews: 12000, badge: "",
+      img: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Fujifilm Instax Mini 12 Camera",
+      price: 6499, mrp: 8499, disc: 24,
+      rating: 4.5, reviews: 3420, badge: "NEW",
+      img: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop&auto=format"
+    }
+  ];
+
+  const bestSellers = [
+    {
+      name: "OnePlus Nord CE 3 Lite 5G 256GB",
+      price: 18999, mrp: 25999, disc: 27,
+      rating: 4.4, reviews: 44231, badge: "",
+      img: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Whirlpool 240L Double Door Fridge",
+      price: 22990, mrp: 34990, disc: 34,
+      rating: 4.3, reviews: 6703, badge: "HOT",
+      img: "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "JBL Flip 6 Bluetooth Speaker",
+      price: 7499, mrp: 12999, disc: 42,
+      rating: 4.6, reviews: 18340, badge: "",
+      img: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Adidas Ultraboost 22 Shoes",
+      price: 8499, mrp: 14999, disc: 43,
+      rating: 4.5, reviews: 11200, badge: "",
+      img: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Samsung 43-inch 4K QLED Smart TV",
+      price: 34999, mrp: 55999, disc: 37,
+      rating: 4.5, reviews: 8820, badge: "HOT",
+      img: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Noise ColorFit Pro 5 Smartwatch",
+      price: 2499, mrp: 6999, disc: 64,
+      rating: 4.2, reviews: 19200, badge: "NEW",
+      img: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Canon EOS 1500D DSLR Camera",
+      price: 29990, mrp: 44990, disc: 33,
+      rating: 4.6, reviews: 5430, badge: "",
+      img: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=300&h=300&fit=crop&auto=format"
+    },
+    {
+      name: "Bosch 7kg Front Load Washing Machine",
+      price: 31990, mrp: 47990, disc: 33,
+      rating: 4.4, reviews: 3890, badge: "",
+      img: "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=300&h=300&fit=crop&auto=format"
+    }
+  ];
+
+
+  function renderProducts(data, containerId) {
+    const grid = document.getElementById(containerId);
+    grid.innerHTML = '';
+    data.forEach((p, i) => {
+      const card = document.createElement('div');
+      card.className = 'product-card';
+      card.innerHTML = `
+        ${p.badge ? `<div class="product-badge ${p.badge === 'HOT' ? 'hot' : ''}">${p.badge}</div>` : ''}
+        <button class="wishlist-btn" id="wl_${containerId}_${i}"
+          onclick="toggleWishlist('wl_${containerId}_${i}', event)">♡</button>
+        <img src="${p.img}" alt="${p.name}"
+          onerror="this.src='https://placehold.co/145x145/e3f2fd/2874f0?text=Product'"/>
+        <div class="product-name">${p.name}</div>
+        <div class="product-rating">
+          <div class="rating-badge">★ ${p.rating}</div>
+          <span class="rating-count">(${p.reviews.toLocaleString()})</span>
+        </div>
+        <div class="product-price">₹${p.price.toLocaleString()}</div>
+        <div class="product-row">
+          <span class="product-mrp">₹${p.mrp.toLocaleString()}</span>
+          <span class="product-discount">${p.disc}% off</span>
+        </div>
+      `;
+      card.addEventListener('click', () =>
+        showToast(`🛒 "${p.name.substring(0, 26)}…" added to cart!`)
+      );
+      grid.appendChild(card);
+    });
+  }
+
+  renderProducts(flashProducts, 'flashGrid');
+  renderProducts(bestSellers,   'bestGrid');
+
+  function toggleWishlist(id, e) {
+    e.stopPropagation();
+    const btn = document.getElementById(id);
+    btn.classList.toggle('active');
+    btn.textContent = btn.classList.contains('active') ? '♥' : '♡';
+    showToast(btn.classList.contains('active') ? 'Added to Wishlist ❤️' : 'Removed from Wishlist');
+  }
+
+
+  let slideIdx = 0;
+  const slides = document.querySelectorAll('.slide');
+  const dots   = document.querySelectorAll('.dot');
+
+  function goSlide(n) {
+    slides[slideIdx].classList.remove('active');
+    dots[slideIdx].classList.remove('active');
+    slideIdx = (n + slides.length) % slides.length;
+    slides[slideIdx].classList.add('active');
+    dots[slideIdx].classList.add('active');
+  }
+  function changeSlide(dir) { goSlide(slideIdx + dir); }
+  setInterval(() => changeSlide(1), 4500);
+  let secs = 2 * 3600 + 45 * 60 + 30;
+  setInterval(() => {
+    if (secs <= 0) return;
+    secs--;
+    document.getElementById('th').textContent = String(Math.floor(secs / 3600)).padStart(2, '0');
+    document.getElementById('tm').textContent = String(Math.floor((secs % 3600) / 60)).padStart(2, '0');
+    document.getElementById('ts').textContent = String(secs % 60).padStart(2, '0');
+  }, 1000);
+  let toastTimer;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+  function handleLogin() {
+    const val = prompt('Enter your email or phone number:');
+    if (val) showToast(`OTP sent to ${val} ✉️`);
+  }
+  function handleSearch() {
+    const q = document.getElementById('searchInput').value.trim();
+    if (q) showToast(`🔍 Searching for "${q}"…`);
+  }
+  document.getElementById('searchInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter') handleSearch();
+  });
+</script>
+
+</body>
+</html>
